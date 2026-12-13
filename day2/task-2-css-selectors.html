@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+
+    <style>
+        * {
+            font-family: Arial;
+        }
+
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        #heading {
+            color: red;
+        }
+
+        .para {
+            color: green;
+            font-size: 18px;
+        }
+
+        h2, h3 {
+            color: purple;
+        }
+
+        div p {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        a:hover {
+            color: red;
+            font-size: 20px;
+        }
+
+        input:focus {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Selectors</h1>
+
+    <h2>Element Selector</h2>
+    <h3>This is a heading</h3>
+
+    <h2 id="heading">ID Selector</h2>
+
+    <p class="para">This paragraph uses a class selector.</p>
+
+    <h2>Grouping Selector</h2>
+    <h3>Both headings use the same CSS style.</h3>
+
+    <h2>Descendant Selector</h2>
+    <div>
+        <p>This paragraph is inside a div element.</p>
+    </div>
+
+    <h2>Pseudo-Class Selector</h2>
+    <a href="https://www.google.com">Visit Google</a>
+
+    <h2>Focus Selector</h2>
+    <input type="text" placeholder="Enter your name">
+
+</body>
+</html>
