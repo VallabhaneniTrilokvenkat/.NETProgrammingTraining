@@ -1,0 +1,33 @@
+
+body {
+    font-family: Arial;
+    background-color: #eef2f7;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.container {
+    background-color: white;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #1e3a8a;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+}
+
+p, li {
+    font-size: 17px;
+    line-height: 1.8;
+}
